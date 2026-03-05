@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin id="cordova-plugin-self-update-ios-loader" version="1.0.0" xmlns="http://apache.org/cordova/ns/plugins/1.0" xmlns:android="http://schemas.android.com/apk/res/android">
+  <name>SelfUpdateIOSLoader</name>
+  <description>iOS bridge to load external file bundles with WKWebView.</description>
+  <license>MIT</license>
+
+  <js-module src="www/self-update-ios-loader.js" name="SelfUpdateIOSLoader">
+    <clobbers target="window.SelfUpdateIOSLoader" />
+  </js-module>
+
+  <platform name="ios">
+    <config-file target="config.xml" parent="/*">
+      <feature name="SelfUpdateIOSLoader">
+        <param name="ios-package" value="SelfUpdateIOSLoader" />
+      </feature>
+    </config-file>
+    <source-file src="src/ios/SelfUpdateIOSLoader.m" />
+  </platform>
+</plugin>

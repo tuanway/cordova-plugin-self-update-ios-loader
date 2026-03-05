@@ -1,0 +1,19 @@
+{
+  "name": "cordova-plugin-self-update-ios-loader",
+  "version": "1.0.0",
+  "description": "iOS-only Cordova bridge to load external file bundles with proper WKWebView read access.",
+  "cordova": {
+    "id": "cordova-plugin-self-update-ios-loader",
+    "platforms": [
+      "ios"
+    ]
+  },
+  "keywords": [
+    "cordova",
+    "ios",
+    "wkwebview",
+    "self-update"
+  ],
+  "author": "tuanway",
+  "license": "MIT"
+}
